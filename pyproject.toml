@@ -5,7 +5,7 @@ description = "MCP server for Cookidoo - search recipes, plan meals, manage shop
 requires-python = ">=3.13"
 dependencies = [
     "mcp[cli]",
-    "cookidoo-api",
+    "cookidoo-api>=0.19.0",
     "python-dotenv",
 ]
 

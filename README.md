@@ -18,6 +18,7 @@ An MCP (Model Context Protocol) server that wraps the unofficial [cookidoo-api](
 - Python 3.13+
 - [uv](https://docs.astral.sh/uv/) package manager
 - A Cookidoo account (cookidoo.com)
+- `cookidoo-api` **≥ 0.19** (Vorwerk retired password-grant login in May 2026; login now uses OAuth2 + PKCE)
 
 ### Configuration
 
@@ -31,7 +32,8 @@ cp .env.example .env
 COOKIDOO_EMAIL=your@email.com
 COOKIDOO_PASSWORD=your-password
 
-# Optional localization (defaults to ch / de-CH)
+# Optional localization (defaults to ch / de-CH).
+# Use discovered locale codes (e.g. pl / pl, not pl-PL).
 # COOKIDOO_COUNTRY_CODE=ch
 # COOKIDOO_LANGUAGE=de-CH
 ```
